@@ -1,0 +1,479 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756465962961
+  modified: 1756465962961
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_260d641cf8a4419199b4cf12bd89cf96
+      created: 1756466411880
+      modified: 1757081027505
+      sortKey: -1756466411880
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_1117a00f0689444c85ca272d3ca205a2
+          created: 1756466467460
+          modified: 1756466467460
+          sortKey: -1756466467460
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_3d81664dd3404475ab0e143665a25ffb
+          created: 1756485434611
+          modified: 1756485447478
+          sortKey: -1756485434612
+          description: ""
+  - name: Escola
+    meta:
+      id: fld_4262571f211545f7ba0c2a5def3a96fb
+      created: 1757081045644
+      modified: 1757081045644
+      sortKey: -1757081045644
+      description: ""
+    children:
+      - name: Professores
+        meta:
+          id: fld_e44aa6e3a35641bc9a2a220107e36ca7
+          created: 1757081078185
+          modified: 1757081124792
+          sortKey: -1757081117780
+          description: ""
+      - name: Disciplinas
+        meta:
+          id: fld_7a5876d6455a4535a6fbcaa6a5f6066d
+          created: 1757081090968
+          modified: 1757081090968
+          sortKey: -1757081090968
+          description: ""
+      - name: Possui
+        meta:
+          id: fld_6e57ea1fa60f496995545860741e1d3d
+          created: 1757081108976
+          modified: 1757081108976
+          sortKey: -1757081108976
+          description: ""
+      - name: Turmas
+        meta:
+          id: fld_5e9ba686610a4d81a600863e09c265c2
+          created: 1757081117680
+          modified: 1757081117680
+          sortKey: -1757081117680
+          description: ""
+  - name: Loja
+    meta:
+      id: fld_ea1956ccc2e84721a6871c54a6ddd131
+      created: 1758287804611
+      modified: 1760705974481
+      sortKey: -1758287804611
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_407a034b7bae4ca8a75f74655406b298
+          created: 1758287824244
+          modified: 1758287845187
+          sortKey: -1758287842834
+          description: ""
+      - name: Pedidos
+        meta:
+          id: fld_bf9d64d5abca4980b1c6c826c2e2b249
+          created: 1758287834174
+          modified: 1758287846933
+          sortKey: -1758287842784
+          description: ""
+      - name: Produtos
+        meta:
+          id: fld_5b65a270c99e404182b521f913bd94da
+          created: 1758287842734
+          modified: 1758287842734
+          sortKey: -1758287842734
+          description: ""
+  - name: Locadora
+    meta:
+      id: fld_368019f60cac4401a617dd62910cb7eb
+      created: 1758893357990
+      modified: 1758893357990
+      sortKey: -1758893357990
+      description: ""
+  - name: BACK END persona
+    meta:
+      id: fld_33017bf8eef4418e96a02ff5408d4440
+      created: 1761074161051
+      modified: 1761074161050
+      sortKey: -1761074161051
+      description: ""
+    children:
+      - name: Professores
+        meta:
+          id: fld_0ae7b20cf42f4e33aef528f265d53d6a
+          created: 1761074201967
+          modified: 1761074201967
+          sortKey: -1761074201967
+          description: ""
+      - name: Coordenadores
+        meta:
+          id: fld_fb1c48c2cafb4f61b5f84fbb6091db1e
+          created: 1761074209976
+          modified: 1761074209976
+          sortKey: -1761074209976
+          description: ""
+      - name: Atividades
+        meta:
+          id: fld_e1e9bae918ea481489e699e09f29cc44
+          created: 1761074224271
+          modified: 1761074224271
+          sortKey: -1761074224271
+          description: ""
+      - name: Responsaveis
+        meta:
+          id: fld_4fda884699ec4c7e9040343a805e2197
+          created: 1761074233206
+          modified: 1761074233206
+          sortKey: -1761074233206
+          description: ""
+      - name: Alunos
+        meta:
+          id: fld_27589dacb4ec466fb749676db76ded80
+          created: 1761074242064
+          modified: 1761074242064
+          sortKey: -1761074242064
+          description: ""
+  - name: Prova Esportes
+    meta:
+      id: fld_045dffca34cb49eda8bb01f5a11000a1
+      created: 1764679574869
+      modified: 1764679579684
+      sortKey: -1764679574869
+      description: ""
+  - name: Sabor Divino
+    meta:
+      id: fld_ef6c0ee1d0bd44008fad1ac4326af508
+      created: 1764704603637
+      modified: 1764704603637
+      sortKey: -1764704603637
+      description: ""
+    children:
+      - url: http://localhost:3000/item/listar
+        name: Listar item
+        meta:
+          id: req_4435edac5e134d2ab091811b00bab86c
+          created: 1764704644077
+          modified: 1764706226259
+          isPrivate: false
+          description: ""
+          sortKey: -1764705349838
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/item/cadastrar
+        name: cadastrar item
+        meta:
+          id: req_288da634f7fc4d2a97c8e8e3fb2ecfe2
+          created: 1764705206585
+          modified: 1764705426773
+          isPrivate: false
+          description: ""
+          sortKey: -1764705206585
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome":"agua",
+            	"preco":"5",
+            	"tipo":"bebida"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/listar/mesas
+        name: Listar Mesas
+        meta:
+          id: req_929fda003d2645f5bf573484403dc749
+          created: 1764705467622
+          modified: 1764706223784
+          isPrivate: false
+          description: ""
+          sortKey: -1764705848197
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/cadastrar/mesa
+        name: Cadastrar Mesas
+        meta:
+          id: req_afb6106301bd4c87bb85dbaa4b48f7c4
+          created: 1764705493091
+          modified: 1764706131855
+          isPrivate: false
+          description: ""
+          sortKey: -1764705493091
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"numero":"12",
+            	"situacao":"ocupada"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/cadastrar/pedido/mesa
+        name: Cadastrar Pedido Mesa
+        meta:
+          id: req_b56d6e2de6ad4f90b224204dd8a50b71
+          created: 1764706203303
+          modified: 1764940204320
+          isPrivate: false
+          description: ""
+          sortKey: -1764706203303
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id_mesa":2,
+            	"status":"livre"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/listar/mesa/1
+        name: Listar Pedido Mesa
+        meta:
+          id: req_4bd56534ed6449a4854a765529652043
+          created: 1764931236817
+          modified: 1764941212939
+          isPrivate: false
+          description: ""
+          sortKey: -1764931236817
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/total/mesa/12
+        name: Total Mesa
+        meta:
+          id: req_4ec7b0e6a611465d85ee402d66d1a01b
+          created: 1764931649641
+          modified: 1764941220721
+          isPrivate: false
+          description: ""
+          sortKey: -1764931649641
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/relatorio/maispedidos
+        name: Relatorio Mais Pedidos
+        meta:
+          id: req_92f521e3f96f4ecda75bfb407b1004af
+          created: 1764931798218
+          modified: 1764931850935
+          isPrivate: false
+          description: ""
+          sortKey: -1764931798218
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/relatorio/totalvendido
+        name: Relatorio Total Vendido
+        meta:
+          id: req_9664fe95bd724832a397e972e2be9c5f
+          created: 1764931865514
+          modified: 1764932908065
+          isPrivate: false
+          description: ""
+          sortKey: -1764931897174.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/cadastrar/pedido/item
+        name: Cadastrar Pedido Item
+        meta:
+          id: req_c9c35769fb4b43c1bf7e471d0ad473b0
+          created: 1764931996131
+          modified: 1764941299334
+          isPrivate: false
+          description: ""
+          sortKey: -1764931996131
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id_pedido":1,
+            	"id_item":2,
+            	"quantidade":"10"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+          - name: Authorization
+            value: bearer
+              eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImNhcmxvc0BnbWFpbC5jb20iLCJpYXQiOjE3NjQ5NDEyNDIsImV4cCI6MTc2NDk0NDg0Mn0.G2O05PZSGn2c441f1jut-elmQDW4tzYWBRiaIOmp4UI
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/login
+        name: Login
+        meta:
+          id: req_98a842b96fbc49d0be1eff156075efa2
+          created: 1764932901609
+          modified: 1764939881356
+          isPrivate: false
+          description: ""
+          sortKey: -1764932901609
+        method: POST
+        body:
+          mimeType: application/json
+          text: |
+            {
+              "email": "carlos@gmail.com",
+              "senha": "123456"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466021616
+    modified: 1756466021616
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466021609
+    modified: 1756466021609
+    isPrivate: false
